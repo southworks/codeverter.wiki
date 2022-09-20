@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-* Constants
+* [[Constants|Constants]]
 * Variables
 * Enumerates
 * Interfaces
