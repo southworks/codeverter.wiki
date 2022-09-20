@@ -2,12 +2,13 @@
 
 ## Table of contents
 
-* [[Constants|Constants]]
-* Variables
+* Globals
+    * [[Constants|Constants]]
+    * [[Variables|Variables]]
+    * Functions
 * Enumerates
 * Interfaces
 * Classes
     * Constructor
     * Properties
     * Methods
-* Functions
