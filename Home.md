@@ -6,7 +6,7 @@
     * [[Constants|Constants]]
     * [[Variables|Variables]]
     * Functions
-* Enumerates
+* [[Enumerates|Enumerates]]
 * Interfaces
 * Classes
     * Constructor
