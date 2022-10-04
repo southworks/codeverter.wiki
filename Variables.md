@@ -1,10 +1,10 @@
 # Typescript
 ```typescript
-var foo: string = "this is a variable";
+var variable: string = "this is a variable";
 ```
 or
 ```typescript
-let foo: string = "this is a variable";
+let variable: string = "this is a variable";
 ```
 
 # C#
@@ -15,15 +15,100 @@ namespace Codeverter
 {
     public static class Helper
     {
-        public static string Foo = "this is a variable";
+        public static string Variable = "this is a variable";
     }
 }
 
 ```
 
-# Go
+## Supported types
+### string
+
+```csharp
+public static string Variable = "this is a variable";
+```
+
+### number
+```csharp
+public static int Variable = 1;
+```
+
+### bool
+```csharp
+public static bool Variable = true;
+```
+
+### array
+```csharp
+public static int[] Numbers = new int[] { 1, 2, 3 };
+public static string[] Animals = new string[] { "cat", "dog", "horse" };
+```
+
+### datetime
+```csharp
+public static DateTime Variable = new DateTime(); // original constant assignation as comment
+```
+
+### reference
+```csharp
+public static Variable Variable = null; // original constant assignation as comment
+```
+
+# GO
 ```golang
 package codeverter
 
-var Foo string = "this is a variable"
+var Variable string = "this is a variable"
+```
+
+## Supported types
+### string
+
+```golang
+var Variable string = "this is a variable"
+```
+
+### number
+```golang
+var Variable int = 1
+```
+
+### bool
+```golang
+var Variable bool = true
+```
+
+### array
+```golang
+var Numbers []int = []int{1, 2, 3}
+var Animals []string = []string{"cat", "dog", "horse"}
+```
+
+### datetime
+```golang
+var Variable time.Time = time.Now() // original constant assignation as comment
+```
+
+### reference
+```golang
+var Variable Foo // original constant assignation as comment
+```
+
+## Type inference
+
+Supported. For example:
+
+### Typescript
+```typescript
+let variable = "this is a variable";
+```
+
+### C#
+```csharp
+public static string Variable = "this is a variable";
+```
+
+### GO
+```golang
+var Variable string = "this is a variable"
 ```
