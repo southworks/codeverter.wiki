@@ -36,13 +36,20 @@ public const bool CONST_VALUE = true;
 ```
 
 ### array
-[issue #48](github.com/southworks/codeverter/issues/48)
+```csharp
+public static readonly int[] NUMBERS = new int[] { 1, 2, 3 };
+public static readonly string[] ANIMALS = new string[] { "cat", "dog", "horse" };
+```
 
 ### datetime
-[issue #48](github.com/southworks/codeverter/issues/48)
+```csharp
+public static readonly DateTime CONST_VALUE = new DateTime(); // original constant assignation as comment
+```
 
 ### reference
-[issue #48](github.com/southworks/codeverter/issues/48)
+```csharp
+public static readonly Foo CONST_VALUE = null; // original constant assignation as comment
+```
 
 # GO
 ```golang
@@ -69,14 +76,19 @@ const CONST_VALUE bool = true
 ```
 ### array
 ```golang
-var CONST_VALUE []int = []int {1, 2, 3}
+var NUMBERS []int = []int{1, 2, 3}
+var ANIMALS []string = []string{"cat", "dog", "horse"}
 ```
 
 ### datetime
-[issue #48](github.com/southworks/codeverter/issues/48)
+```golang
+var CONST_VALUE time.Time = time.Now() // original constant assignation as comment
+```
 
 ### reference
-[issue #48](github.com/southworks/codeverter/issues/48)
+```golang
+var CONST_VALUE Foo // original constant assignation as comment
+```
 
 ## Type inference
 
