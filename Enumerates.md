@@ -4,8 +4,8 @@
 
 ```typescript
 export enum Animals {
-  Dog = 1,
-  Cat = 2
+    Dog = 1,
+    Cat = 2
 }
 ```
 
@@ -43,8 +43,8 @@ const (
 
 ```typescript
 export enum Animals {
-  Dog,
-  Cat
+    Dog,
+    Cat
 }
 ```
 
@@ -82,8 +82,8 @@ const (
 
 ```typescript
 export enum Animals {
-  Dog = "dog",
-  Cat = "cat"
+    Dog = "dog",
+    Cat = "cat"
 }
 ```
 
