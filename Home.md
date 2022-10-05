@@ -5,7 +5,7 @@
 * Globals
     * [[Constants|Constants]]
     * [[Variables|Variables]]
-    * Functions
+    * [[Functions|Functions]]
 * [[Enumerates|Enumerates]]
 * Interfaces
 * Classes
