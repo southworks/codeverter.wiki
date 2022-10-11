@@ -42,7 +42,7 @@ interface Feline extends Animal {
 }
 ```
 
-# C#
+### C#
 ```csharp
 namespace Codeverter
 {
@@ -59,7 +59,7 @@ namespace Codeverter
 }
 ```
 
-# GO
+### GO
 ```golang
 package codeverter
 
