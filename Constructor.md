@@ -125,11 +125,11 @@ func NewFoo() *foo {
 }
 ```
 
-# [Body](https://github.com/southworks/codeverter/wiki/Functions#body)
+# [[Body|Functions#body]]
 
-# [Variable/Constant declaration](https://github.com/southworks/codeverter/wiki/Functions#variableconstant-declaration)
+# [[Variable/Constant declaration|Functions#variableconstant-declaration]]
 
-# [Parameters](https://github.com/southworks/codeverter/wiki/Functions#parameters)
+# [[Parameters|Functions#parameters]]
 
 # Property declaration
 
