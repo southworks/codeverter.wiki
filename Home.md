@@ -9,6 +9,6 @@
 * [[Enumerates|Enumerates]]
 * [[Interfaces|Interfaces]]
 * Classes
-    * Constructor
+    * [[Constructor|Constructor]]
     * Properties
     * Methods
