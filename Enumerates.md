@@ -36,6 +36,20 @@ const (
 	Cat = 2
 )
 ```
+## Visual Basic
+
+In Visual Basic those are wrapped into a Module
+
+```vb
+Namespace Codeverter
+    Module Helper
+        Enum Animals
+            Dog = 1
+            Cat = 2
+        End Enum
+    End Module
+End Namespace
+```
 
 # Autoincrementals
 
@@ -74,6 +88,20 @@ const (
 	Dog int = iota
 	Cat
 )
+```
+## Visual Basic
+
+In Visual Basic those are wrapped into a Module
+
+```vb
+Namespace Codeverter
+    Module Helper
+        Enum Animals
+            Dog
+            Cat
+        End Enum
+    End Module
+End Namespace
 ```
 
 # Strings
