@@ -40,6 +40,17 @@ func NewFoo() *Foo {
 	return &f
 }
 ```
+### Visual Basic
+
+```vb
+Namespace Codeverter
+    Public Class Foo
+        Public Sub Foo()
+            ' // initialization here
+        End Sub
+    End Class
+End Namespace
+```
 
 ## Protected
 
@@ -82,6 +93,16 @@ func NewFoo() *foo {
 	return &f
 }
 ```
+### Visual Basic
+```vb
+Namespace Codeverter
+    Public Class Foo
+        Protected Sub Foo()
+            ' // initialization here
+        End Sub
+    End Class
+End Namespace
+```
 
 ## Private
 
@@ -123,6 +144,16 @@ func NewFoo() *foo {
 	//        // initialization here
 	return &f
 }
+```
+### Visual Basic
+```vb
+Namespace Codeverter
+    Public Class Foo
+        Private Sub Foo()
+            ' // initialization here
+        End Sub
+    End Class
+End Namespace
 ```
 
 # [[Body|Functions#body]]
@@ -173,4 +204,17 @@ func NewFoo() *Foo {
 	//        // initialization here
 	return &f
 }
+```
+
+## Visual Basic
+```vb
+Namespace Codeverter
+    Public Class Foo
+        Public Property Bar As String
+
+        Public Sub Foo()
+            ' // initialization here
+        End Sub
+    End Class
+End Namespace
 ```
