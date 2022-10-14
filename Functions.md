@@ -30,6 +30,17 @@ func DoFoo() {
 	return
 }
 ```
+# Visual Basic
+
+In Visual Basic those are wrapped into a Module
+```vb
+Namespace Codeverter
+    Module Helper
+        Public Sub DoFoo()
+        End Sub
+    End Module
+End Namespace
+```
 
 # Body
 
@@ -67,6 +78,17 @@ func Fibonacci(num int) int {
 	//    return fibonacci(num - 1) + fibonacci(num - 2);
 	return 0
 }
+```
+## Visual Baisic
+
+```vb
+Public Function Fibonacci(num As Integer) As Integer
+    ' if (num <= 1) {
+    ' return 1
+    ' }
+    ' return fibonacci(num - 1) + fibonacci(num - 2)
+    return 0
+End Function
 ```
 
 # Variable/Constant declaration
@@ -154,6 +176,39 @@ func DeclareVars() {
 	return
 }
 ```
+## Visual Basic
+### Variables
+* string
+* number
+* boolean
+* date => initialized with default value and the original one as a comment
+* array
+* reference => initialized with null and the original one as a comment
+
+### Constants
+* string
+* number
+* boolean
+* date => migrated as variable
+* array => migrated as variable
+* reference => migrated as variable
+
+```vb
+Public Sub DeclareVars()
+    Dim constValue As String = "random string"
+    Dim varNum As Integer = 10
+    Dim varBool As Boolean = true
+    Dim varDate As Date = new DateTime() 'new Date()
+    Dim varArray As Integer() = { 10 }
+    Dim varRef As Crypto = Crypto 'Crypto
+    ' let constValue = "random string"
+    ' let varNum = 10
+    ' let varBool = true
+    ' let varDate = new Date()
+    ' let varArray = [10]
+    ' let varRef = Crypto
+End Sub
+```
 
 # Return
 
@@ -184,6 +239,14 @@ func GetOffset() int {
 	return 0
 }
 ```
+## Visual Basic
+
+```vb
+Public Function GetOffset() As Integer
+    ' return 100
+    return 0
+End Function
+```
 
 # Parameters
 
@@ -212,4 +275,13 @@ func Sum(val1 int, val2 int) int {
 	//    return val1 + val2;
 	return 0
 }
+```
+
+## Visual Basic
+
+```vb
+Public Function Sum(val1 As Integer, val2 As Integer) As Integer
+    ' return val1 + val2
+    return 0
+End Function
 ```
