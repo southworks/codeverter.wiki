@@ -89,6 +89,52 @@ var CONST_VALUE time.Time = time.Now() // original constant assignation as comme
 ```golang
 var CONST_VALUE Foo // original constant assignation as comment
 ```
+# Visual Basic
+
+In Visual Basic those are wrapped into a Module
+
+```vb
+Namespace Codeverter
+{
+    Module Helper
+    {
+        Const CONST_VALUE As String = "THIS IS A CONSTANT"
+    }
+}
+```
+
+## Supported types
+### string
+
+```vb
+Const CONST_VALUE As String = "THIS IS A CONSTANT"
+```
+
+### number
+```vb
+Const CONST_VALUE AS Integer = 50
+```
+
+### bool
+```vb
+Const CONST_VALUE AS Boolean = True
+```
+
+### array
+```vb
+ReadOnly NUMBERS As Integer() = { 1, 2, 3 }
+ReadOnly ANIMALS As String() = { "cat", "dog", "horse" }
+```
+
+### datetime
+```vb
+ReadOnly  CONST_VALUE AS Date = new DateTime() 'original constant assignation as comment
+```
+
+### reference
+```vb
+ReadOnly CONST_VALUE As Foo  = New Foo() 'original constant assignation as comment
+```
 
 ## Type inference
 
@@ -107,4 +153,9 @@ public const string CONST_VALUE = "THIS IS A CONSTANT";
 ### GO
 ```golang
 const CONST_VALUE string = "THIS IS A CONSTANT"
+```
+
+### Visual Basic
+```vb
+Const CONST_VALUE As String = "THIS IS A CONSTANT"
 ```
