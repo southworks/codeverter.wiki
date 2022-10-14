@@ -97,7 +97,6 @@ var Variable Foo // original constant assignation as comment
 In C# those are wrapped into a static class
 
 ```vb
-namespace Codeverter
 Namespace Codeverter
     Module Helper
         Dim variable As String = "THIS IS A CONSTANT"
