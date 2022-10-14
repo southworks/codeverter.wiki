@@ -27,6 +27,15 @@ type Animal interface {
 	IsDomestic() bool
 }
 ```
+# Visual Basic
+```vb
+Namespace Codeverter
+    Public Interface IAnimal
+        Property Name As String
+        Function IsDomestic() As Boolean
+    End Interface
+End Namespace
+```
 
 ## Inheritance
 
@@ -71,4 +80,18 @@ type Feline interface {
 	Animal
 	Purr()
 }
+```
+
+### Visual Basic
+```vb
+Namespace Codeverter
+    Public Interface IAnimal
+        Property Name As String
+        Function IsDomestic() As Boolean
+    End Interface
+
+    Public Interface IFeline : IAnimal
+        Sub Purr()
+    End Interface
+End Namespace
 ```
