@@ -93,6 +93,51 @@ var Variable time.Time = time.Now() // original constant assignation as comment
 ```golang
 var Variable Foo // original constant assignation as comment
 ```
+# Visual Basic
+In C# those are wrapped into a static class
+
+```vb
+namespace Codeverter
+Namespace Codeverter
+    Module Helper
+        Dim variable As String = "THIS IS A CONSTANT"
+    End Module
+End Namespace
+
+```
+
+## Supported types
+### string
+
+```vb
+Dim variable As String = "THIS IS A CONSTANT"
+```
+
+### number
+```vb
+Dim variable As Integer = 1
+```
+
+### bool
+```vb
+Dim variable As Boolean = true
+```
+
+### array
+```vb
+Dim constant As Integer() = { 1, 2, 3 }
+Dim  Animals As String() = { "cat", "dog", "horse" }
+```
+
+### datetime
+```vb
+Dim constant As Date = new DateTime() 'new Date()
+```
+
+### reference
+```vb
+Dim constant As Foo = New Foo() 'new Foo()
+```
 
 ## Type inference
 
@@ -111,4 +156,9 @@ public static string Variable = "this is a variable";
 ### GO
 ```golang
 var Variable string = "this is a variable"
+```
+
+### Visual Basic
+```vb
+Dim variable As String = "this is a variable"
 ```
