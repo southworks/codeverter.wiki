@@ -95,12 +95,10 @@ In Visual Basic those are wrapped into a Module
 
 ```vb
 Namespace Codeverter
-{
     Module Helper
-    {
         Const CONST_VALUE As String = "THIS IS A CONSTANT"
-    }
-}
+    End Module
+End Namespace
 ```
 
 ## Supported types
@@ -112,28 +110,28 @@ Const CONST_VALUE As String = "THIS IS A CONSTANT"
 
 ### number
 ```vb
-Const CONST_VALUE AS Integer = 50
+Const CONST_VALUE As Integer = 50
 ```
 
 ### bool
 ```vb
-Const CONST_VALUE AS Boolean = True
+Const CONST_VALUE As Boolean = true
 ```
 
 ### array
 ```vb
-ReadOnly NUMBERS As Integer() = { 1, 2, 3 }
-ReadOnly ANIMALS As String() = { "cat", "dog", "horse" }
+ReadOnly CONSTANTG As Integer() = { 1, 2, 3 }
+ReadOnly CONSTANTG As String() = { "cat", "dog", "horse" }
 ```
 
 ### datetime
 ```vb
-ReadOnly  CONST_VALUE AS Date = new DateTime() 'original constant assignation as comment
+ReadOnly CONSTANT As Date = new DateTime() 'new Date()
 ```
 
 ### reference
 ```vb
-ReadOnly CONST_VALUE As Foo  = New Foo() 'original constant assignation as comment
+ReadOnly CONSTANT As Foo = New Foo() 'new Foo()
 ```
 
 ## Type inference
